@@ -11,22 +11,22 @@ const links = [
 		name: 'Home',
 	},
 	{
-		id: 1,
+		id: 2,
 		to: '#',
 		name: 'New',
 	},
 	{
-		id: 1,
+		id: 3,
 		to: '#',
 		name: 'Popular',
 	},
 	{
-		id: 1,
+		id: 4,
 		to: '#',
 		name: 'Trending',
 	},
 	{
-		id: 1,
+		id: 5,
 		to: '#',
 		name: 'Categories',
 	},

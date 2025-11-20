@@ -15,8 +15,11 @@ export default function HamburgerMenu({ links, setIsOpen }) {
 					/>
 				</button>
 				<ul className='flex flex-col space-y-6 items-start justify-start '>
-					{links.map(({ to, name }) => (
-						<li className='text-preset-3 '>
+					{links.map(({ id, to, name }) => (
+						<li
+							className='text-preset-3'
+							key={id}
+						>
 							<Link to={to}>
 								<p className='text-navy-950 text-preset-6 hover:text-navy-600 transition-colors'>
 									{name}

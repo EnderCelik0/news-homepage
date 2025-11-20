@@ -6,6 +6,7 @@ export default function Articles() {
 		<ul className='grid grid-cols-1  lg:grid-cols-3 gap-10'>
 			{data.map(({ articleNumber, title, description, img }) => (
 				<Article
+					key={articleNumber}
 					articleNumber={articleNumber}
 					title={title}
 					description={description}
