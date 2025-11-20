@@ -4,7 +4,7 @@ export default function Hero() {
 	return (
 		<div className='lg:col-span-2 flex flex-col gap-8'>
 			<img
-				src='./src/assets/web-3-desktop.jpg'
+				src='/assets/web-3-desktop.jpg'
 				alt='hero-image'
 			/>
 			<div className='grid grid-cols-1 lg:grid-cols-2 gap-8'>

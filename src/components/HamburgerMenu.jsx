@@ -1,5 +1,5 @@
 import Link from './ui/Link';
-import MenuClose from '../assets/menu-close.svg';
+import MenuClose from '/assets/menu-close.svg';
 
 export default function HamburgerMenu({ links, setIsOpen }) {
 	return (

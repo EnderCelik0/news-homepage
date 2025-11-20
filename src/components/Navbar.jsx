@@ -1,6 +1,7 @@
 import HamburgerMenu from './HamburgerMenu';
 import Link from './ui/Link';
-import Menu from '../assets/menu.svg';
+import Menu from '/assets/menu.svg';
+import Logo from '/assets/logo.svg';
 import { useState } from 'react';
 
 const links = [
@@ -38,8 +39,8 @@ export default function Navbar() {
 		<nav>
 			<div className='flex justify-between items-center'>
 				<img
-					src='./src/assets/logo.svg'
-					alt=''
+					src={Logo}
+					alt='brand-logo'
 				/>
 				<div>
 					<ul className='hidden md:flex md:gap-8'>
