@@ -1,0 +1,107 @@
+@import 'tailwindcss';
+
+@theme {
+	/* disable all tailwind colors */
+	--color-*: initial;
+
+	/* Colors */
+	--color-white: #ffffff;
+	--color-black: #000000;
+	--color-grey-200: #d8d8d8;
+	--color-grey-300: #c5c6ce;
+	--color-navy-600: #5e607a;
+	--color-navy-950: #00001a;
+	--color-gold-400: #e9aa52;
+	--color-red-500: #f15d51;
+
+	/* Custom Spacing */
+	--spacing-100: 8px;
+	--spacing-300: 24px;
+	--spacing-400: 32px;
+	--spacing-500: 40px;
+	--spacing-800: 64px;
+	--spacing-1100: 88px;
+
+	--font-inter: 'Inter', sans-serif;
+
+	--animate-fade-in: fadeIn 0.3s ease-in-out;
+	--animate-slide-in-right: slideInRight 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+	from {
+		opacity: 0;
+	}
+	to {
+		opacity: 1;
+	}
+}
+
+@keyframes slideInRight {
+	from {
+		transform: translateX(100%);
+		opacity: 0;
+	}
+	to {
+		transform: translateX(0);
+		opacity: 1;
+	}
+}
+
+@layer components {
+	/* Typography Presets */
+	.text-preset-1 {
+		font-family: Inter, sans-serif;
+		font-weight: 800;
+		font-size: 56px;
+		line-height: 56px;
+		letter-spacing: 0px;
+	}
+
+	.text-preset-2 {
+		font-family: Inter, sans-serif;
+		font-weight: 800;
+		font-size: 40px;
+		line-height: 40px;
+		letter-spacing: 0px;
+	}
+
+	.text-preset-3 {
+		font-family: Inter, sans-serif;
+		font-weight: 700;
+		font-size: 32px;
+		line-height: 32px;
+		letter-spacing: 0px;
+	}
+
+	.text-preset-4 {
+		font-family: Inter, sans-serif;
+		font-weight: 800;
+		font-size: 20px;
+		line-height: 24px;
+		letter-spacing: 0px;
+	}
+
+	.text-preset-5 {
+		font-family: Inter, sans-serif;
+		font-weight: 800;
+		font-size: 18px;
+		line-height: 24px;
+		letter-spacing: 0px;
+	}
+
+	.text-preset-6 {
+		font-family: Inter, sans-serif;
+		font-weight: 400;
+		line-height: 26px;
+		letter-spacing: 0px;
+	}
+
+	.text-preset-7 {
+		font-family: Inter, sans-serif;
+		font-weight: 700;
+		font-size: 14px;
+		line-height: 24px;
+		letter-spacing: 4.38px;
+	}
+}
